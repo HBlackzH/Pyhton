@@ -20,3 +20,4 @@ print(int_um, type(int_um))
 
 print('Nome:', nome,'Idade:', idade, 'É maior de idade:',maior_de_idade)
 
+
