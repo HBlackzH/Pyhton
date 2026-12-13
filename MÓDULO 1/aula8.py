@@ -1,5 +1,4 @@
 # Operadores aritméticos
-
 adicao = 10 + 10
 print('Adição', adicao)
 
