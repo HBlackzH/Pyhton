@@ -6,9 +6,7 @@
 # str, int, float, bool
 
 print('a' + 'b')
-
 print(1 + 2)
-
 print('1' + 1)
 #Nessa caso ocorrerá um erro porque o python não aceitar somar uma str(string/texto) com um int(número) e irá gerar um TypeErro
 
