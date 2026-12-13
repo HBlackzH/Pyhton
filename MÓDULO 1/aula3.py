@@ -4,6 +4,7 @@ Tipo de Tipagem = Forte / Dinâmica
 str -> string -> texto
 Strings são textos que estão dentro de aspas
 """
+
 print(1234)
 
 # Aspas simples
